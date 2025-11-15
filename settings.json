@@ -1,0 +1,69 @@
+{
+  "project": {
+    "name": "Face Recognition + Speech-to-Text System",
+    "version": "1.0.0",
+    "description": "Backend configuration for video face recognition and Whisper/WhisperX transcription"
+  },
+
+  "paths": {
+    "known_faces": "known_faces",
+    "input_videos": "input",
+    "output": "output",
+    "storage": "storage",
+    "recordings": "storage/recordings",
+    "transcripts": "storage/transcripts",
+    "processed_videos": "storage/processed_videos"
+  },
+
+  "whisper": {
+    "model_size": "small",
+    "use_whisperx": true,
+    "compute_device": "auto",
+    "temperature": 0.0,
+    "beam_size": 5,
+    "language": "auto"
+  },
+
+  "face_recognition": {
+    "model": "hog",
+    "tolerance": 0.50,
+    "frame_resize_factor": 0.5,
+    "max_disappeared_frames": 20
+  },
+
+  "tracking": {
+    "default_tracker": "centroid",
+    "centroid": {
+      "maxDisappeared": 20
+    },
+    "sort": {
+      "enabled": false,
+      "max_age": 10,
+      "min_hits": 3
+    }
+  },
+
+  "ffmpeg": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "loglevel": "error",
+    "preferred_extension": ".wav"
+  },
+
+  "api": {
+    "backend_url": "http://localhost:8000",
+    "cors_allow_all": true
+  },
+
+  "output_settings": {
+    "save_srt": true,
+    "save_vtt": true,
+    "save_txt": true,
+    "merge_output_video": true
+  },
+
+  "logging": {
+    "level": "info",
+    "save_logs": false
+  }
+}

@@ -1,0 +1,43 @@
+# ----------------------------
+# Core Backend
+# ----------------------------
+fastapi
+uvicorn[standard]
+python-multipart
+
+# ----------------------------
+# Face Recognition
+# ----------------------------
+opencv-python
+face_recognition
+imutils
+numpy
+scipy
+
+# ----------------------------
+# Whisper / WhisperX
+# ----------------------------
+whisper
+git+https://github.com/m-bain/whisperX.git
+
+# Torch is NOT pinned because user machines vary.
+# Install manually using:
+#   https://pytorch.org/get-started/locally/
+#
+# Example for CUDA 11.8:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#
+# Example for CPU-only:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+torch
+
+# ----------------------------
+# Utilities
+# ----------------------------
+pydub
+ffmpeg-python
+
+# ----------------------------
+# Optional (if needed)
+# ----------------------------
+scikit-learn
